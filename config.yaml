@@ -92,7 +92,7 @@ sources:
     enabled: true
     url: https://www.wbg-erfurt.de/wohnen/wohnungssuche
   immoscout24:                # liest die Mails deines ImmoScout-Suchauftrags aus Gmail (siehe README)
-    enabled: false            # auf true setzen, sobald Suchauftrag + Gmail-Filter eingerichtet sind
+    enabled: true            # auf true setzen, sobald Suchauftrag + Gmail-Filter eingerichtet sind
     folder: ImmoScout         # Name des Gmail-Labels, in das der Filter die Mails legt
     days_back: 3              # nur Mails der letzten X Tage lesen
     imap_host: imap.gmail.com
