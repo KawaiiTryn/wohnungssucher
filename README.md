@@ -12,7 +12,7 @@ Ein Bot, der alle 10 Minuten diese Seiten nach Mietwohnungen in Erfurt durchsuch
 
 Gemeldet wird eine Wohnung nur, wenn sie **alle** Kriterien aus `config.yaml` erfüllt. Du bekommst **eine E-Mail pro Lauf**, und zwar nur, wenn es wirklich etwas Neues gibt. Steht dieselbe Wohnung bei mehreren Portalen, wird sie nur einmal gemeldet.
 
-ImmoScout24 ist absichtlich nicht dabei: Die Seite blockt automatisierte Abrufe (Captcha).
+ImmoScout24 blockt automatisierte Abrufe (Captcha). Der Bot liest es deshalb über die Benachrichtigungs-Mails deines eigenen ImmoScout-Suchauftrags aus Gmail, siehe unten. Diese Quelle ist optional.
 
 ---
 
@@ -66,6 +66,18 @@ copy .env.example .env      # dann .env mit deinen Mail-Daten füllen
 Danach läuft alles automatisch alle 10 Minuten von ca. 5 bis 24 Uhr.
 
 ---
+
+## ImmoScout24 über Gmail einrichten (optional)
+1. **Suchauftrag bei ImmoScout24:** Auf immobilienscout24.de einloggen und nach „Wohnung mieten, Erfurt“ suchen. Die Filter ruhig grob lassen, z. B. nur die Höchstmiete. Den Rest filtert der Bot. Dann „Suche speichern“ und als Benachrichtigung **E-Mail, sofort** wählen. Die Mails müssen an die Gmail-Adresse gehen, die auch der Bot benutzt (`SMTP_USER`).
+2. **Gmail-Filter:** In Gmail oben ins Suchfeld `from:(immobilienscout24.de)` eingeben, rechts auf das Filter-Symbol klicken, dann **„Filter erstellen“**. Dort anhaken:
+   - **Posteingang überspringen (Archivieren)**
+   - **Label anwenden:** neues Label `ImmoScout`
+   - optional **„Filter auch auf … übereinstimmende Konversationen anwenden“**
+3. **Bot einschalten:** In `config.yaml` bei `immoscout24:` den Wert `enabled: true` setzen.
+
+Der Bot liest den Ordner nur, er löscht nichts und markiert nichts als gelesen. Er benutzt dafür dasselbe App-Passwort wie für den Mailversand.
+
+Einschränkung: Die ImmoScout-Mails enthalten nur Eckdaten. Pflicht-Stichwörter wie „Einbauküche“ prüft der Bot dort deshalb nicht (`skip_required_keywords: true`). In der Meldung steht dann „bitte selbst prüfen“. Steht `skip_required_keywords` auf `false`, meldet der Bot ImmoScout-Wohnungen nur, wenn das Stichwort im Titel steht.
 
 ## Kriterien später ändern
 `config.yaml` direkt auf GitHub bearbeiten (Stift-Symbol) und speichern. Die Änderung gilt ab dem nächsten Lauf. Wohnungen, die schon einmal geprüft wurden, werden nicht neu bewertet. Willst du nach einer großen Änderung alles neu prüfen lassen, lösche `state/seen.json`.

@@ -23,7 +23,7 @@ log = logging.getLogger(__name__)
 
 SOURCE_NAMES = {
     "immowelt": "Immowelt", "kleinanzeigen": "Kleinanzeigen", "wg-gesucht": "WG-Gesucht",
-    "kowo": "KoWo Erfurt", "wbg-erfurt": "WbG Erfurt",
+    "kowo": "KoWo Erfurt", "wbg-erfurt": "WbG Erfurt", "immoscout24": "ImmoScout24 (per Suchauftrags-Mail)",
 }
 
 
@@ -50,8 +50,13 @@ def _card_html(l: Listing, c: dict) -> str:
         ("Anbieter", l.provider or "–"),
     ]
     tr = "".join(f"<tr><td style='color:#666;padding:2px 12px 2px 0'>{e(k)}</td><td>{e(v)}</td></tr>" for k, v in rows)
-    note = ("<p style='color:#a60;margin:6px 0 0'>Hinweis: Die KoWo hat keine Direktlinks. "
-            "Im Portal auf „Ich suche eine Wohnung“ → „Immobilien“ klicken.</p>") if l.source == "kowo" else ""
+    note = ""
+    if l.source == "kowo":
+        note = ("<p style='color:#a60;margin:6px 0 0'>Hinweis: Die KoWo hat keine Direktlinks. "
+                "Im Portal auf „Ich suche eine Wohnung“ → „Immobilien“ klicken.</p>")
+    if l.extra.get("skip_required_keywords") and c.get("require_keywords_any"):
+        note += ("<p style='color:#a60;margin:6px 0 0'>Hinweis: Bei ImmoScout24 sieht der Bot nur die Eckdaten aus der "
+                 f"Benachrichtigung – bitte selbst prüfen: {e(', '.join(c['require_keywords_any'][:3]))}.</p>")
     return (f"<div style='border:1px solid #ddd;border-radius:8px;padding:12px 16px;margin:0 0 14px'>"
             f"<a href='{e(l.url)}' style='font-size:16px;font-weight:bold;color:#0a58ca'>{e(l.title or 'Wohnung')}</a>"
             f"<table style='margin-top:8px;font-size:14px'>{tr}</table>{note}"

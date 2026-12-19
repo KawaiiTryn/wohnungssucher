@@ -101,6 +101,8 @@ def check(l: Listing, c: dict, final: bool) -> tuple[bool, list[str]]:
             why.append(f"Stichwort '{kw}'")
             break
     req = c.get("require_keywords_any") or []
+    if l.extra.get("skip_required_keywords"):
+        req = []        # Quelle liefert keinen Volltext (ImmoScout-Mails) – Hinweis steht in der Mail
     if req and not any(_keyword_hit(text, kw) for kw in req):
         if final or l.detail_loaded:
             why.append("keins der Pflicht-Stichwörter")

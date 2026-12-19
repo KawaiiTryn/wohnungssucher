@@ -91,6 +91,15 @@ sources:
   wbg-erfurt:                 # Wohnungsbaugenossenschaft Erfurt eG
     enabled: true
     url: https://www.wbg-erfurt.de/wohnen/wohnungssuche
+  immoscout24:                # liest die Mails deines ImmoScout-Suchauftrags aus Gmail (siehe README)
+    enabled: false            # auf true setzen, sobald Suchauftrag + Gmail-Filter eingerichtet sind
+    folder: ImmoScout         # Name des Gmail-Labels, in das der Filter die Mails legt
+    days_back: 3              # nur Mails der letzten X Tage lesen
+    imap_host: imap.gmail.com
+    # Die Mails enthalten nur Eckdaten, keinen Volltext. true = require_keywords_any (z. B.
+    # Einbauküche) wird für ImmoScout nicht geprüft, die Mail sagt dann "bitte selbst prüfen".
+    # false = ImmoScout-Wohnungen nur melden, wenn das Wort im Titel steht.
+    skip_required_keywords: true
 
 # ----------------------------------------------------------------------------
 #  Verhalten
