@@ -87,7 +87,9 @@ def send(msg: EmailMessage) -> bool:
     if "gmail" in host:
         pwd = pwd.replace(" ", "")   # Google zeigt App-Passwörter in 4er-Gruppen mit Leerzeichen an
     if not (host and user and pwd and to):
-        log.warning("SMTP nicht konfiguriert – Mail wird nur angezeigt:\n%s\n%s", msg["Subject"],
+        missing = [k for k, v in (("SMTP_HOST", host), ("SMTP_USER", user), ("SMTP_PASSWORD", pwd), ("MAIL_TO", to)) if not v]
+        log.warning("SMTP nicht konfiguriert (fehlt: %s – auf GitHub als Repository-Secret anlegen). "
+                    "Mail wird nur angezeigt:\n%s\n%s", ", ".join(missing), msg["Subject"],
                     msg.get_body(("plain",)).get_content())
         return False
     msg["From"] = os.environ.get("MAIL_FROM", user)
