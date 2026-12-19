@@ -1,0 +1,103 @@
+# ============================================================================
+#  Wohnungssucher – Einstellungen
+#  >>> Trag hier DEINE Kriterien ein (die Werte unten sind nur Beispiele). <<<
+#  "null" bedeutet: egal / kein Limit.
+# ============================================================================
+
+criteria:
+  max_warm_rent: 1200          # € Warmmiete (Gesamtmiete inkl. Neben- & Heizkosten)
+  max_cold_rent: null         # € Kaltmiete (optional, zusätzlich)
+  # Manche Anzeigen nennen nur die Kaltmiete. Dann wird die Warmmiete geschätzt:
+  # Kaltmiete + Wohnfläche × diesen Wert (€/m² für Nebenkosten + Heizung).
+  estimate_warm_per_sqm: 3.0
+
+  rooms_min: 2
+  rooms_max: 5
+  size_min: 50                # m²
+  size_max: null
+
+  # Stadtteile oder PLZ. Leer lassen = ganz Erfurt.
+  # Beispiel: [Altstadt, Löbervorstadt, Brühlervorstadt, Andreasvorstadt, "99084"]
+  districts_include: [Altstadt, 99084]
+  districts_exclude: []       # z. B. [Herrenberg, Drosselberg]
+
+  exclude_ground_floor: false # true = keine Erdgeschoss-/Souterrain-Wohnungen
+  exclude_temporary: true     # true = keine befristeten Angebote / Zwischenmieten
+
+  # Anzeigen mit diesen Wörtern im Titel/Text fliegen raus.
+  # Verneinungen werden erkannt: "kein WBS erforderlich" wird NICHT aussortiert.
+  exclude_keywords:
+    - WBS
+    - Wohnberechtigungsschein
+    - Tauschwohnung
+    - Wohnungstausch
+    - Tausch
+    - Zwischenmiete
+    - Untermiete
+    - Untervermietung
+    - befristet
+    - möbliert
+    - vollmöbliert
+    - WG-Zimmer
+    - Senioren
+    - betreutes Wohnen
+    - Service-Wohnen
+    - Gewerbe
+    - Büro
+    - Ferienwohnung
+    - Monteur
+    - Wohnungsgesuch
+
+  # Mindestens eins dieser Wörter muss vorkommen (leer = egal). z. B. [Balkon, Terrasse, Loggia]
+  require_keywords_any: [Einbauküche, Einbau-Küche, EBK, Küche inklusive, inkl. Küche, Küchenzeile]
+
+  # Was tun, wenn eine Anzeige einen Wert gar nicht angibt?
+  # Hier aufgeführte Werte müssen bekannt sein, sonst keine Meldung.
+  # (price = Miete, rooms = Zimmer, size = Fläche)
+  reject_if_unknown: [price, rooms, size]
+
+# ----------------------------------------------------------------------------
+#  Quellen  (enabled: false = abschalten)
+# ----------------------------------------------------------------------------
+sources:
+  immowelt:
+    enabled: true
+    region_path: thuringen/erfurt-99084/ad08de10449
+    room_subpages: true       # zusätzlich /zimmer-N/-Seiten laden (mehr Abdeckung)
+    # Ausstattungs-Unterseiten: Anzeigen von dort bekommen das Merkmal in die Beschreibung,
+    # damit require_keywords_any greift (Immowelt-Listen haben sonst keine Ausstattungsdaten).
+    feature_pages:
+      einbaukueche: Einbauküche
+  kleinanzeigen:
+    enabled: true
+    city_slug: erfurt
+    location_id: 3741
+    pages: 2
+    fetch_details: true       # Detailseite lesen (Warmmiete, Etage, Volltext)
+  wg-gesucht:
+    enabled: true
+    city_name: Erfurt
+    city_id: 33
+    pages: 1
+    include_1_zimmer: true    # nur relevant, wenn rooms_min <= 1
+    fetch_details: true
+  kowo:                       # Kommunale Wohnungsgesellschaft Erfurt
+    enabled: true
+    host: https://portal1s.easysquare.com
+    alias: kowoerfurt
+    brand: kow
+    sap_client: 541
+    api: "6.280"
+  wbg-erfurt:                 # Wohnungsbaugenossenschaft Erfurt eG
+    enabled: true
+    url: https://www.wbg-erfurt.de/wohnen/wohnungssuche
+
+# ----------------------------------------------------------------------------
+#  Verhalten
+# ----------------------------------------------------------------------------
+# Erster Lauf: "notify" = eine Sammel-Mail mit allen aktuell passenden Wohnungen,
+#              "silent" = aktuelle Angebote nur merken, ab dann nur Neues melden.
+first_run: notify
+max_detail_fetches_per_run: 15
+alert_after_failed_runs: 12   # Warnmail, wenn eine Quelle so oft hintereinander scheitert
+forget_after_days: 60         # gemerkte Anzeigen nach X Tagen ohne Sichtung vergessen
