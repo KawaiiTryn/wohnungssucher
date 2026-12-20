@@ -2,10 +2,11 @@ name: Wohnungssucher
 
 on:
   schedule:
-    # Alle 10 Minuten von 04:00 bis 22:50 UTC = ca. 5–24 Uhr deutscher Zeit (Sommer +1 h).
-    # GitHub startet geplante Läufe oft ein paar Minuten verspätet, das ist normal.
-    # PRIVATES Repo? Dann "*/30 4-22 * * *" nehmen, sonst reichen die 2000 Gratis-Minuten nicht.
-    - cron: "*/10 4-22 * * *"
+    # Alle 10 Minuten von 04:03 bis 22:53 UTC = ca. 5–24 Uhr deutscher Zeit (Sommer +1 h).
+    # Krumme Minuten (:03, :13, ...) statt :00/:10, weil GitHub zu vollen Minuten überlastet ist
+    # und geplante Läufe dann stark verzögert oder ganz auslässt (Zeitpläne sind nur "best effort").
+    # PRIVATES Repo? Dann "3,33 4-22 * * *" nehmen, sonst reichen die 2000 Gratis-Minuten nicht.
+    - cron: "3-59/10 4-22 * * *"
   workflow_dispatch: {}        # "Run workflow"-Knopf für manuelle Läufe
 
 permissions:
