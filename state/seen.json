@@ -1,13 +1,7 @@
 {
- "errors": {
-  "wg-gesucht": {
-   "alerted": false,
-   "count": 1,
-   "last": "HTTPSConnectionPool(host='www.wg-gesucht.de', port=443): Max retries exceeded with url: /wohnungen-in-Erfurt.33.2.1.0.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.wg-gesucht.de', port=443) at 0x7fe9955d3e30>, 'Connection to www.wg-gesucht.de timed out. (connect timeout=30)'))"
-  }
- },
+ "errors": {},
  "initialized": true,
- "last_run": "2027-01-01T00:52:48+00:00",
+ "last_run": "2027-01-01T12:08:15+00:00",
  "notified": [
   {
    "at": "2026-12-19T20:38:13+00:00",
@@ -92,7 +86,7 @@
   },
   "immowelt:2367SGEIVVM6": {
    "first_seen": "2026-12-29T19:37:35+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "# (KLEINE) # 3 Zimmerwohnung mit viel Platz für ihre Ideen!",
    "why": [
@@ -111,7 +105,7 @@
   },
   "immowelt:23I1BH7I569B": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Wohnen am Moskauer Platz Wohnung Typ DG2",
    "why": [
@@ -122,7 +116,7 @@
   },
   "immowelt:23LWHDIERERF": {
    "first_seen": "2026-12-22T22:31:46+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "SONDERKONDITIONEN STUDENTEN und Auszubildende!1-Zimmer-Apartment zu Sonderkonditionen - 488,00 € kom",
    "why": [
@@ -133,13 +127,13 @@
   },
   "immowelt:23NZ7HRNV5G1": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": true,
    "title": "Sonnige 2 ZKBB, Parkett, Einbauküche, TG, Altstadt"
   },
   "immowelt:23T6W4381TL5": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "hübsche ruhige 4 -Raumwohnung im Dachgeschoß zum Wohlfühlen",
    "why": [
@@ -149,7 +143,7 @@
   },
   "immowelt:245BTZPFN9G1": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "4-Raumwohnung frei (WG geeignet) Krämpfervorstadt Erfurt",
    "why": [
@@ -171,13 +165,13 @@
   },
   "immowelt:261A2CAIP59H": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": true,
    "title": "Moderne 2-Zimmer-Wohnung mit Weitblick"
   },
   "immowelt:261B45PI3TVB": {
    "first_seen": "2026-12-23T22:18:49+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Erfurt Zentrumsnah - attraktive 4 ZimmerWohnung, PKW-Stellplatz",
    "why": [
@@ -187,7 +181,7 @@
   },
   "immowelt:261HVPD2U25U": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Einziehen, ankommen, wohlfühlen - diese 4-Raum Wohnung überzeugt! **",
    "why": [
@@ -218,7 +212,7 @@
   },
   "immowelt:26254JF4JQKQ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH **Mehr Raum zum Leben: Attraktive 4-Raum-Wohnung mit Eckbalkon**",
    "why": [
@@ -248,7 +242,7 @@
   },
   "immowelt:262UP8RJ4FPJ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Neubau: 3-Zimmer-Wohnung mit Balkon – Steigereck **",
    "why": [
@@ -259,7 +253,7 @@
   },
   "immowelt:2634CPTE5T7S": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "2-Raum Maisonette-Wohnung mit großzügigem Atelier, optional mit Einbauküche",
    "why": [
@@ -269,7 +263,7 @@
   },
   "immowelt:263CSEGV9YSB": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Vollmöblierte 2-Zimmer-Terrassenwohnung mit Stellplatz in Erfurt-Frienstedt",
    "why": [
@@ -289,7 +283,7 @@
   },
   "immowelt:264FPBW9IQ9A": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 4 Zimmer mit herrlichem Blick über Erfurt",
    "why": [
@@ -298,7 +292,7 @@
   },
   "immowelt:264K1UBRHQTK": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "2-Raumwohnung mit Gartenzugang und Tiefgaragenstellplatz",
    "why": [
@@ -308,7 +302,7 @@
   },
   "immowelt:264TBTPEK5MJ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH **Mehr als nur vier Wände: Ihr neues Zuhause mit Terrasse & 2 Bädern**",
    "why": [
@@ -319,7 +313,7 @@
   },
   "immowelt:264VFCX6MEXN": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Große Familie? Großes Zuhause! 4 Schlafzimmer | 2 Loggien | 2 Bäder | HWR | Tiefgarage | Aufzug",
    "why": [
@@ -330,13 +324,13 @@
   },
   "immowelt:264W9ERQG9NG": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": true,
    "title": "Stilvolle 2-Zimmer-Wohnung mit besonders großem Balkon"
   },
   "immowelt:265HTAGPKATY": {
    "first_seen": "2026-12-22T17:50:39+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Sanierte Etagenwohnung mit 2 Balkonen in Erfurt Daberstedt",
    "why": [
@@ -379,7 +373,7 @@
   },
   "immowelt:2669S62TQRT2": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Top-sanierte Wohnung im Hochparterre mit Balkon und Garten in EGA-Nähe zu vermieten!",
    "why": [
@@ -399,7 +393,7 @@
   },
   "immowelt:266B4BJ1ABAC": {
    "first_seen": "2026-12-27T17:15:44+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Über diese Immobilie",
    "why": [
@@ -410,7 +404,7 @@
   },
   "immowelt:266KZ9HBTC27": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Ihr neues Zuhause: Moderne 4-Zimmer-Wohnung mit großem Balkon**",
    "why": [
@@ -430,7 +424,7 @@
   },
   "immowelt:2676RGE76FCX": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Erstbezug nach Renovierung inkl. Küche: Dachgeschosswohnung sucht neuen Mieter",
    "why": [
@@ -439,7 +433,7 @@
   },
   "immowelt:267A7BY3PTHS": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "hochwertige 5-Raumwohnung mit EBK u. TG- Kombi aus Wohnen u. Arbeiten - Nähe Domplatz",
    "why": [
@@ -448,7 +442,7 @@
   },
   "immowelt:268G6NCNTNPP": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Wohnen über den Dächern Erfurts – 3-Raum Maisonette im Erstbezug **",
    "why": [
@@ -467,7 +461,7 @@
   },
   "immowelt:268JI4RV8QW4": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 3-Zimmer-Wohnung mit Balkon in Erfurt-Zentrum",
    "why": [
@@ -496,7 +490,7 @@
   },
   "immowelt:26947LDPPYHF": {
    "first_seen": "2026-12-28T12:46:57+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Ankommen und Wohlfühlen – frisch renovierte 4-Zimmer-Wohnung in der Erfurter Andreasvorstadt",
    "why": [
@@ -512,7 +506,7 @@
   },
   "immowelt:269AHHL6TV8A": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "CORDULA IMMOBILIEN im beliebten Dachgeschoß wohnen - CORDULA 33",
    "why": [
@@ -532,7 +526,7 @@
   },
   "immowelt:269XWU1NC4SJ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Nachmieter gesucht für moderne 3-Raum-Wohnung mit Einbauküche + Eckbalkon nach Erstbezug",
    "why": [
@@ -553,7 +547,7 @@
   },
   "immowelt:26A5H5TR1Z11": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Maisonette Wohnung im Zentrum",
    "why": [
@@ -562,7 +556,7 @@
   },
   "immowelt:26AAKW7LRY9M": {
    "first_seen": "2026-12-22T10:58:39+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH **Helle 3-Raum-Wohnung im Herzen des Quartiers**",
    "why": [
@@ -573,7 +567,7 @@
   },
   "immowelt:26ADBA5MSZLK": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Exklusives Penthouse mit Weitblick über Erfurt **",
    "why": [
@@ -593,7 +587,7 @@
   },
   "immowelt:26BPL5YFCUYH": {
    "first_seen": "2026-12-27T10:56:27+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "TAUSCHWOHNUNG 5 Zimmer gegen mindestens 3 Zimmer",
    "why": [
@@ -604,7 +598,7 @@
   },
   "immowelt:26BQB2KY2DL7": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Wohn(t)raum am Steigereck – 4 Zimmer im Erstbezug **",
    "why": [
@@ -633,7 +627,7 @@
   },
   "immowelt:26C3ACLYPNU6": {
    "first_seen": "2026-12-22T22:31:46+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Gemütliche 2-Raum-Wohnung im Rieth",
    "why": [
@@ -644,7 +638,7 @@
   },
   "immowelt:26C4AZKZVSX6": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Stilvolles Wohnen auf großzügigem Raum – 4-Zimmer-Wohnung mit Extras **",
    "why": [
@@ -655,7 +649,7 @@
   },
   "immowelt:26C9EEKQMXY1": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "3-R-WE zentral gelegen",
    "why": [
@@ -664,7 +658,7 @@
   },
   "immowelt:26CD9PN3APWU": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "ATLAS Immobilien: 2 Zimmer, Erstbezug nach Kernsanierung, Bad mit Wanne und Dusche und Einbauküche",
    "why": [
@@ -673,7 +667,7 @@
   },
   "immowelt:26CHHMZ8C7XH": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Moderne 3-Zimmer-Wohnung im Herzen von Erfurt",
    "why": [
@@ -683,7 +677,7 @@
   },
   "immowelt:26DMMVT11R34": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Schöne 2-Zimmer-Wohnung mit Balkon!",
    "why": [
@@ -694,7 +688,7 @@
   },
   "immowelt:26DR8K1VE4LV": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "3-Zimmer-Apartment in Löbervorstadt, Erfurt Süd",
    "why": [
@@ -704,7 +698,7 @@
   },
   "immowelt:26DTM98GM9EN": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** 3-Raum-Wohnung am Steigereck – Großzügiges Wohnen mit zwei Bädern **",
    "why": [
@@ -715,7 +709,7 @@
   },
   "immowelt:26E2SU6WB9YB": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "3-Zimmer-Etagenwohnung am Erfurter Stadtpark mit großem Balkon",
    "why": [
@@ -725,12 +719,23 @@
   },
   "immowelt:26E8WDR1B5VX": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 2-Raum-Dachgeschosswohnung mit offenem Wohnkonzept und Balkon",
    "why": [
     "Stadtteil nicht in Wunschliste",
     "keins der Pflicht-Stichwörter"
+   ]
+  },
+  "immowelt:26EPQY131UDB": {
+   "first_seen": "2027-01-01T12:08:15+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
+   "match": false,
+   "title": "TAUSCHWOHNUNG Potsdam, Babelsberg Nord: Geräumige Wohnung",
+   "why": [
+    "Warmmiete 2165 € > 1200 €",
+    "Stadtteil nicht in Wunschliste",
+    "Stichwort 'Tauschwohnung'"
    ]
   },
   "immowelt:26EV8P3H7QHH": {
@@ -746,7 +751,7 @@
   },
   "immowelt:26F3P1J8APYA": {
    "first_seen": "2026-12-29T19:37:35+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Helles Wohnen mit durchdachtem Grundriss**",
    "why": [
@@ -755,7 +760,7 @@
   },
   "immowelt:26F7FZ3TAPGM": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Große Etagenwohnung mit 2 Balkonen in Erfurt Daberstedt",
    "why": [
@@ -766,7 +771,7 @@
   },
   "immowelt:26F953BNAU89": {
    "first_seen": "2026-12-20T15:26:35+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** 3-Raum-Wohnung mit Wannenbad & Gäste-WC am Steigereck **",
    "why": [
@@ -777,7 +782,7 @@
   },
   "immowelt:26F9P2RR94MR": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** 3 Räume, die mehr können – Erstbezug am Steigereck **",
    "why": [
@@ -788,7 +793,7 @@
   },
   "immowelt:26FAXPCY4TCQ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Urban wohnen: Attraktive 3-Zimmer-Wohnung im Zentrum",
    "why": [
@@ -797,7 +802,7 @@
   },
   "immowelt:26FI2EEP16RE": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Steigereck | 4-Raum-Wohnung mit modernem Wohnflair **",
    "why": [
@@ -808,7 +813,7 @@
   },
   "immowelt:26FJYFRIFJLD": {
    "first_seen": "2026-12-23T17:52:46+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Sanierte 3-Zimmer-Maisonette mit Einbauküche in der Andreasvorstadt, verfügbar ab 01.03.2027",
    "why": [
@@ -817,7 +822,7 @@
   },
   "immowelt:26G8NFFWMJTB": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Gemütliche 3-Zimmer-Wohnung in Erfurt: Ideal für Singles oder Paare",
    "why": [
@@ -827,7 +832,7 @@
   },
   "immowelt:26GBIFAUQRRR": {
    "first_seen": "2026-12-28T23:02:26+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Suche Nachmieter für 1-Zimmer-Wohnung inkl. Küche",
    "why": [
@@ -838,7 +843,7 @@
   },
   "immowelt:26GGKYMIJ8RI": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Wohnen am Schwemmbach – großzügige 4-Raum-Neubauwohnung mit 2 Balkonen **",
    "why": [
@@ -859,7 +864,7 @@
   },
   "immowelt:26GHXPWIXXG7": {
    "first_seen": "2026-12-24T11:09:31+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Komplett Möblierte 1-Raum-Wohnung an der Schmalen Gera",
    "why": [
@@ -879,7 +884,7 @@
   },
   "immowelt:26GMXLHIEJLF": {
    "first_seen": "2026-12-24T11:09:31+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Gemütliche 2-raumwohnung,Bad mit Fenster ,",
    "why": [
@@ -889,7 +894,7 @@
   },
   "immowelt:26GNG9A7VFG2": {
    "first_seen": "2026-12-23T17:52:46+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Moderne 4-Zimmer-Wohnung mit zwei Bädern und Außenbereich",
    "why": [
@@ -898,7 +903,7 @@
   },
   "immowelt:26GU7BKQ74UA": {
    "first_seen": "2026-12-20T19:27:24+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 3-Zimmer-Wohnung am Zoopark!",
    "why": [
@@ -918,7 +923,7 @@
   },
   "immowelt:26GZCTJ92HVR": {
    "first_seen": "2026-12-22T17:50:39+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Moderne 4-Zimmer-Wohnung in der Erfurter Altstadt",
    "why": [
@@ -929,7 +934,7 @@
   },
   "immowelt:26HGJ3LV17T1": {
    "first_seen": "2026-12-23T17:52:46+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "+++ 3-Raum-Wohnung: 65 m² + Frisch saniert + Sofort beziehbar + Keine Durchgangszimmer + Tageslichtb",
    "why": [
@@ -939,7 +944,7 @@
   },
   "immowelt:26HYSY5YECBD": {
    "first_seen": "2026-12-22T17:50:39+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 4-Raum-Wohnung am Leipziger Platz zum 01.03.2027",
    "why": [
@@ -949,13 +954,13 @@
   },
   "immowelt:26I3X9METSZJ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": true,
    "title": "2-Zimmer-Wohnung Aufzug in der Erfurter Altstadt"
   },
   "immowelt:26IFQPREIQVZ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Über den Dächern der Löbervorstadt: 85 m² Maisonette mit Stellplatz",
    "why": [
@@ -964,7 +969,7 @@
   },
   "immowelt:26IK4ZYYJPWN": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Stilvolle 3-Zimmer-Wohnung mit Loggia in Erfurt-Daberstedt – Erstbezug nach Sanierung",
    "why": [
@@ -974,7 +979,7 @@
   },
   "immowelt:26IY9EKSFLNP": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "2-Raum-Wohnung Teichstraße 70, Erfurt",
    "why": [
@@ -1013,7 +1018,7 @@
   },
   "immowelt:26JY7FBTAWGA": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH **Wohnqualität neu erleben – 4-Zimmer mit Balkon & Wannenbad**",
    "why": [
@@ -1033,7 +1038,7 @@
   },
   "immowelt:26K2EVRMMSAP": {
    "first_seen": "2026-12-31T11:54:55+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "moderne Maisonette-Wohnung mit Einbauküche in ruhiger Altstadtlage",
    "why": [
@@ -1043,7 +1048,7 @@
   },
   "immowelt:26K2WP2T67ZA": {
    "first_seen": "2026-12-23T17:52:46+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "+++ 2-Raum-Wohnung: 40 m² + Frisch saniert + Sofort beziehbar + Tageslichtbad mit Dusche + Abstellra",
    "why": [
@@ -1064,7 +1069,7 @@
   },
   "immowelt:26KIKEHD6JUW": {
    "first_seen": "2026-12-22T17:50:39+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH **Modern wohnen: Helle 3-Raum-Wohnung mit Wohlfühlfaktor**",
    "why": [
@@ -1085,7 +1090,7 @@
   },
   "immowelt:26LS69YSNSZ4": {
    "first_seen": "2026-12-27T17:15:44+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Wohn(t)raum im Skandi-Charme, 2 Zimmer, offene Küche, Duschbad, Einbauküche, großer Balkon und Parkp",
    "why": [
@@ -1095,7 +1100,7 @@
   },
   "immowelt:26M6C58EAFWG": {
    "first_seen": "2026-12-29T19:37:35+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Charmanter Altbauwohn(t)raum 4 Zimmer_Küche_Bad und Wintergarten in Gründerzeitvilla_Brühlervorstadt",
    "why": [
@@ -1105,7 +1110,7 @@
   },
   "immowelt:26MBLEISS6MI": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Attraktiver Erstbezug mit 4 Zimmern im Erdgeschoss **",
    "why": [
@@ -1116,7 +1121,7 @@
   },
   "immowelt:26MCSZ6V59JL": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Über diese Immobilie",
    "why": [
@@ -1126,7 +1131,7 @@
   },
   "immowelt:26MM119C5616": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Wohnen mit Weitblick, Balkon und guter Anbindung im Rieth.",
    "why": [
@@ -1136,7 +1141,7 @@
   },
   "immowelt:26MMQCDEZV26": {
    "first_seen": "2026-12-22T22:31:46+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Frisch sanierte 2-Raum-Wohnung mit Balkon im Rieth",
    "why": [
@@ -1147,7 +1152,7 @@
   },
   "immowelt:26MNBSA1J9E5": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "TAUSCHWOHNUNG Erfurt Andreasvorstadt: 4-Zimmer-Wohnung, 95 m²",
    "why": [
@@ -1168,7 +1173,7 @@
   },
   "immowelt:26N3K71E3DTA": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Maisonette-Traum! Renovierte 3 Zimmer-Wohnung mit Balkon & Garten & 2 Stellplätzen",
    "why": [
@@ -1179,7 +1184,7 @@
   },
   "immowelt:26N58S56816R": {
    "first_seen": "2026-12-23T22:18:49+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Wunderschöne Maisonettewohnung in Altstadtnähe mit Einbauküche und Gartennutzung",
    "why": [
@@ -1199,7 +1204,7 @@
   },
   "immowelt:26NIS2WRS5MN": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "ATLAS IMMOBILIEN: 2 ZKB Balkon im Brühl",
    "why": [
@@ -1208,7 +1213,7 @@
   },
   "immowelt:26NKC3RMB8F1": {
    "first_seen": "2026-12-29T19:37:35+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Renovierte 2-Raum-Wohnung mit Balkon, EBK und tollem Schnitt im Mühlenviertel!",
    "why": [
@@ -1228,7 +1233,7 @@
   },
   "immowelt:26NXDS5MH8DH": {
    "first_seen": "2026-12-22T10:58:39+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "gemütliche 2 Raumwohnung in Zentrumsnähe, PKW-Sp möglich",
    "why": [
@@ -1238,7 +1243,7 @@
   },
   "immowelt:26P22ECT19I5": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Neu Renovierte 2-Zimmer-Wohnung in Ilversgehofen, Erfurt",
    "why": [
@@ -1248,7 +1253,7 @@
   },
   "immowelt:26P85HDBV5PN": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Familienfreundliches Wohnen nähe Zoopark!",
    "why": [
@@ -1258,7 +1263,7 @@
   },
   "immowelt:26PDYAK1XTPW": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Gemeinsam statt einsam. Selbstbestimmt leben, Gemeinschaft genießen | WG 55+ | 2 Loggien & Bäder |TG",
    "why": [
@@ -1300,7 +1305,7 @@
   },
   "immowelt:26QMWJRYIJL5": {
    "first_seen": "2026-12-29T19:37:35+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Traumhaftes Wohnen am Wasser: Großzügiges Maisonette-Idyll im Herzen der Erfurter Altstadt",
    "why": [
@@ -1321,7 +1326,7 @@
   },
   "immowelt:26RA3NZQJSK2": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "MÄDELS-WG sucht neue Mitbewohnerin",
    "why": [
@@ -1332,7 +1337,7 @@
   },
   "immowelt:26RGX6N7ATCV": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** Steigereck - Großzügige 4-Raum-Wohnung im Erstbezug **",
    "why": [
@@ -1343,7 +1348,7 @@
   },
   "immowelt:26RMLC1G5WPX": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Moderne 2-Zimmer-Wohnung mit hochwertiger Einbauküche, Loggia und Tiefgarage",
    "why": [
@@ -1363,7 +1368,7 @@
   },
   "immowelt:26SEM9MTSX9S": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "SEHR SCHÖN! Altstadtnah Wohnen in der Theo-Neubauer-Straße",
    "why": [
@@ -1383,7 +1388,7 @@
   },
   "immowelt:26T2TMQZSMIE": {
    "first_seen": "2026-12-24T11:09:31+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Modernisierte 2-Zimmer-Wohnung mit Einbauküche in beliebter Lage der Krämpfervorstadt",
    "why": [
@@ -1393,7 +1398,7 @@
   },
   "immowelt:26T2WBCFJ4WS": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Neu Renovierte 4-Zimmer-Wohnung mit Terrasse in Erfurt, Marbach",
    "why": [
@@ -1414,7 +1419,7 @@
   },
   "immowelt:26TRKWZTY5KU": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH **Ein Zuhause zum Verlieben: Helle 4-Raum-Wohnung mit Balkon**",
    "why": [
@@ -1425,7 +1430,7 @@
   },
   "immowelt:26TWZ1CRTHIJ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Modern, großzügig, besonders – umfassend renovierte 2-Raum-Wohnung mit Balkon!",
    "why": [
@@ -1435,7 +1440,7 @@
   },
   "immowelt:26UUDRE51BKS": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Erfurt-Altstadt: 4-Zimmer Maisonette-Stadthaus mit Terrasse",
    "why": [
@@ -1445,7 +1450,7 @@
   },
   "immowelt:26WBU9968MZW": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "antaris Immobilien GmbH ** 4 Räume für neue Perspektiven – Erstbezug am Steigereck **",
    "why": [
@@ -1467,7 +1472,7 @@
   },
   "immowelt:26WV2D9KDZSQ": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Sanierte Altbauwohnung mit Garten in der Andreasvorstadt",
    "why": [
@@ -1477,7 +1482,7 @@
   },
   "immowelt:26X1AP7V2V17": {
    "first_seen": "2026-12-24T17:41:22+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Wohnung mit Balkon und 2 Zimmern in Ilversgehofen, Erfurt",
    "why": [
@@ -1487,7 +1492,7 @@
   },
   "immowelt:26X715EEFC2U": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Wohnen mit Charakter: 1 ZI DG mit EBK direkt am Luisenpark in Erfurt",
    "why": [
@@ -1508,7 +1513,7 @@
   },
   "immowelt:26XVC3F8VZ9I": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 3-Zimmer-Wohnung im 1. OG mit Aufzug, Badewanne und Gäste-WC in Erfurt-Ilversgehofen",
    "why": [
@@ -1518,7 +1523,7 @@
   },
   "immowelt:26Y2ZSF8ZLBA": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "D16808 +++ 2 Balkone + sehr großzügige 4 Raum Wohnung + Innenstadt +++",
    "why": [
@@ -1529,7 +1534,7 @@
   },
   "immowelt:26YIG9Y6JMIM": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Stilvoll möbliert & sofort wohlfühlen: 46 m² Design-Apartment mit Wohnküche – ab 04.01.2027",
    "why": [
@@ -1540,7 +1545,7 @@
   },
   "immowelt:26YY8DYBEJX6": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Erstbezug: Coole 3-Zimmer-Wohnung mit Wohnküche & eigenem Eingang – perfekt für 2er-WG",
    "why": [
@@ -1550,7 +1555,7 @@
   },
   "immowelt:26Z6XDKSCPRN": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "2-Raum-Wohnung Barkhausenstraße 4, Jacobsenviertel",
    "why": [
@@ -1560,7 +1565,7 @@
   },
   "immowelt:26ZIQAYJQ2ET": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "gemütliche 3 Raumwohnung, im EG, mit Balkon und EBK",
    "why": [
@@ -1569,7 +1574,7 @@
   },
   "immowelt:26ZQ3UAZXY1J": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Koffer packen & losleben – Möbliertes Apartment mit Rundum-Komfort in der Erfurter Altstadt",
    "why": [
@@ -1579,7 +1584,7 @@
   },
   "kleinanzeigen:3064683727": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Monteurwohnung inkl. W-Lan, TV und Küche in Erfurt (ID 901)",
    "why": [
@@ -1649,7 +1654,7 @@
   },
   "kleinanzeigen:3438789988": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "ATLAS IMMOBILIEN: Schöne 3 Raum Wohnung * Garten und Einbauküche*",
    "why": [
@@ -1696,7 +1701,7 @@
   },
   "kleinanzeigen:3500584215": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "MÄDELS-WG sucht neue Mitbewohnerin",
    "why": [
@@ -1727,7 +1732,7 @@
   },
   "kleinanzeigen:3522333462": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 5 Raumwohnung ab sofort zu vermieten",
    "why": [
@@ -1767,7 +1772,7 @@
   },
   "kleinanzeigen:3526855453": {
    "first_seen": "2026-12-22T10:58:39+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Schöne 2 Raumwohnung mit Balkon ab sofort zu vermieten",
    "why": [
@@ -1854,7 +1859,7 @@
   },
   "kleinanzeigen:3558031833": {
    "first_seen": "2026-12-31T19:28:33+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "TAUSCHWOHNUNG Tausche Erfurt-Wohnung für Größeres!",
    "why": [
@@ -1893,7 +1898,7 @@
   },
   "kleinanzeigen:3563650168": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2026-12-19T23:29:01+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "2-Zimmer-Wohnung inklusive Küche in zentraler Lage von Erfurt – Nähe Fachhochschule und Innenstadt",
    "why": [
@@ -1934,7 +1939,7 @@
   },
   "kleinanzeigen:3576059522": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 3 Raumwohnungen ab sofort zu vermieten",
    "why": [
@@ -2084,7 +2089,7 @@
   },
   "kleinanzeigen:3586910626": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 3-Zimmer-Wohnung im 1. OG mit Aufzug, Badewanne und Gäste-WC in Erfurt-Ilversgehofen",
    "why": [
@@ -2114,7 +2119,7 @@
   },
   "kleinanzeigen:3587468598": {
    "first_seen": "2026-12-31T19:28:33+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Voll möblierte 2-Raumwohnung in Erfurt mit Balkon",
    "why": [
@@ -2124,7 +2129,7 @@
   },
   "kleinanzeigen:3587589012": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "DG-Maisonette mit EBK & Dachterrasse im Malerviertel ab 1.2.2027",
    "why": [
@@ -2134,7 +2139,7 @@
   },
   "kleinanzeigen:3588698249": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "moderne 3-Raum-Wohnung mit Einbauküche + Eckbalkon nach Erstbezug",
    "why": [
@@ -2144,7 +2149,7 @@
   },
   "kleinanzeigen:3589701238": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Schöne 2-Zimmer-Wohnung",
    "why": [
@@ -2173,7 +2178,7 @@
   },
   "kleinanzeigen:3592750816": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Wohnen mit Charakter: 3-Zimmer-Altbau Erstbezug nach Renovierung",
    "why": [
@@ -2192,13 +2197,13 @@
   },
   "kleinanzeigen:3593540924": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": true,
    "title": "Moderne 2,5-Zimmer-Wohnung mit großer Sonnenterrasse in der Erfurter Altstadt"
   },
   "kleinanzeigen:3593625493": {
    "first_seen": "2026-12-21T20:23:20+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Nachmieter 3-Raumwohnung 64,50qm ab sofort.",
    "why": [
@@ -2251,7 +2256,7 @@
   },
   "kleinanzeigen:3597444105": {
    "first_seen": "2026-12-28T12:46:57+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Exklusive 5-Zimmer-Penthousewohnung m. Sonnenterrasse Nähe Anger",
    "why": [
@@ -2260,7 +2265,7 @@
   },
   "kleinanzeigen:3598920632": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "SINGLES UND STUDENTEN AUFGEPASST! (kleine) 2-Raumwohnung im Mühlenviertel",
    "why": [
@@ -2270,7 +2275,7 @@
   },
   "kleinanzeigen:3599151571": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Stilvolle 3-Zimmer-Wohnung mit Loggia in Erfurt-Daberstedt – Erstbezug nach Sanierung",
    "why": [
@@ -2357,7 +2362,7 @@
   },
   "kleinanzeigen:3600576692": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Auch als WG geeignet 3 Zimmer Erstbezug nach Renovierung",
    "why": [
@@ -2366,7 +2371,7 @@
   },
   "kleinanzeigen:3600931569": {
    "first_seen": "2026-12-30T11:31:41+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Großzügige 4 Zimmer mit herrlichem Blick über Erfurt",
    "why": [
@@ -2375,7 +2380,7 @@
   },
   "kleinanzeigen:3600943136": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Stilvolle 2-Zimmer-Wohnung mit besonders großem Balkon",
    "why": [
@@ -2384,7 +2389,7 @@
   },
   "kleinanzeigen:3600946734": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Urban wohnen: Attraktive 3-Zimmer-Wohnung im Zentrum",
    "why": [
@@ -2393,7 +2398,7 @@
   },
   "kleinanzeigen:3600947036": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Moderne 2-Zimmer-Wohnung mit Weitblick",
    "why": [
@@ -2402,7 +2407,7 @@
   },
   "kleinanzeigen:3600952937": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Moderne 4-Zimmer-Wohnung mit zwei Bädern und Außenbereich",
    "why": [
@@ -2490,7 +2495,7 @@
   },
   "kleinanzeigen:3602553087": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Erstbezug: 3-Zii-Altbauwohnung, Balkon, EBK, Brühler Garten",
    "why": [
@@ -2840,7 +2845,7 @@
   },
   "kleinanzeigen:3605691740": {
    "first_seen": "2026-12-22T17:50:39+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "(geräumige) 3 Zimmerwohnung mit Einbauküche sucht neuen Mieter",
    "why": [
@@ -2970,7 +2975,7 @@
   },
   "kleinanzeigen:3606740450": {
    "first_seen": "2026-12-24T11:09:31+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Modernisierte 2-Zimmer-Wohnung mit Einbauküche in beliebter Lage der Krämpfervorstadt",
    "why": [
@@ -2980,7 +2985,7 @@
   },
   "kleinanzeigen:3606740618": {
    "first_seen": "2026-12-24T11:09:31+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Komplett Möblierte 1-Raum-Wohnung an der Schmalen Gera",
    "why": [
@@ -3203,7 +3208,7 @@
   },
   "kleinanzeigen:3609215145": {
    "first_seen": "2026-12-28T12:46:57+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Frisch sanierte Wohnung sucht neue Mieter!",
    "why": [
@@ -3349,7 +3354,7 @@
   },
   "kleinanzeigen:3610257747": {
    "first_seen": "2026-12-29T11:58:44+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Perfekt für Azubis und Studenten!",
    "why": [
@@ -3477,7 +3482,7 @@
   },
   "kleinanzeigen:3611048981": {
    "first_seen": "2026-12-30T11:31:41+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Charmante 2-Raum-Wohnung in der Andreasvorstadt",
    "why": [
@@ -3486,7 +3491,7 @@
   },
   "kleinanzeigen:3611242100": {
    "first_seen": "2026-12-30T11:31:41+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Sanierte 3 Raum Wohnung Erfurt/ Hochheim",
    "why": [
@@ -3495,7 +3500,7 @@
   },
   "kleinanzeigen:3611258554": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Dachgeschosswohnung",
    "why": [
@@ -3504,7 +3509,7 @@
   },
   "kleinanzeigen:3611276612": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "3 Raum Wohnung inkl. EBK ab Febr.",
    "why": [
@@ -3513,7 +3518,7 @@
   },
   "kleinanzeigen:3611339470": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "3-Raum-Wohnung inkl. EBK ab Februar",
    "why": [
@@ -3522,7 +3527,7 @@
   },
   "kleinanzeigen:3611428041": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Maisonette-Traum! Renovierte 3 Zimmer-Wohnung mit Balkon & Garten & 2 Stellplätzen",
    "why": [
@@ -3532,7 +3537,7 @@
   },
   "kleinanzeigen:3611492845": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "2-Zi-DG-Wohnung in Erfurt-Dittelstedt zu vermieten",
    "why": [
@@ -3541,7 +3546,7 @@
   },
   "kleinanzeigen:3611523907": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "3 Zi Whg 92 qm Erfurt Altstadt, ruhige Lage WG möglich",
    "why": [
@@ -3559,7 +3564,7 @@
   },
   "kleinanzeigen:3611655926": {
    "first_seen": "2026-12-30T18:40:17+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Vermiete eine 1 Raumwohnung 26m² mit Singleeinbauküche.",
    "why": [
@@ -3570,7 +3575,7 @@
   },
   "kleinanzeigen:3611724182": {
    "first_seen": "2026-12-31T00:00:41+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "3-Zimmer Dachgeschosswohnung in der Löbervorstadt",
    "why": [
@@ -3580,7 +3585,7 @@
   },
   "kleinanzeigen:3611766860": {
    "first_seen": "2026-12-31T00:00:41+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "schöne 3,5 Zimmer Wohnung in ruhiger Lage von Erfurt Gispersleben",
    "why": [
@@ -3589,7 +3594,7 @@
   },
   "kleinanzeigen:3611797253": {
    "first_seen": "2026-12-31T00:00:41+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Schöne 3 Raumwohnung mit Balkon ab März 2027 zu vermieten",
    "why": [
@@ -3598,7 +3603,7 @@
   },
   "kleinanzeigen:3611863775": {
    "first_seen": "2026-12-31T11:54:55+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Gemütliche 2-Zimmer-Wohnung sucht neuen Mieter!",
    "why": [
@@ -3617,7 +3622,7 @@
   },
   "kleinanzeigen:3612033312": {
    "first_seen": "2026-12-31T11:54:55+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Erfurt/Altstadt - moderne Maisonette-Wohnung mit Einbauküche",
    "why": [
@@ -3627,7 +3632,7 @@
   },
   "kleinanzeigen:3612101584": {
    "first_seen": "2026-12-31T19:28:33+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "2 Zimmer-Wohnung in Erfurt– 3. OG mit Aufzug – ab 01.02.",
    "why": [
@@ -3637,7 +3642,7 @@
   },
   "kleinanzeigen:3612329114": {
    "first_seen": "2026-12-31T19:28:33+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Sehr schöne 2 Zimmer Wohnung mit Balkon",
    "why": [
@@ -3645,9 +3650,47 @@
     "Stadtteil nicht in Wunschliste"
    ]
   },
+  "kleinanzeigen:3612418405": {
+   "first_seen": "2027-01-01T12:08:15+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
+   "match": false,
+   "title": "Nachmieter",
+   "why": [
+    "1 Zimmer < 2",
+    "32 m² < 50 m²",
+    "Stadtteil nicht in Wunschliste"
+   ]
+  },
+  "kleinanzeigen:3612445080": {
+   "first_seen": "2027-01-01T12:08:15+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
+   "match": false,
+   "title": "2-Zimmer-Wohnung mit Balkon in Erfurt, 60 m², ab sofort",
+   "why": [
+    "Stadtteil nicht in Wunschliste"
+   ]
+  },
+  "kleinanzeigen:3612475607": {
+   "first_seen": "2027-01-01T12:08:15+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
+   "match": false,
+   "title": "Nachmieter gesucht - 2-Raum-Wohnung - 99086 Erfurt",
+   "why": [
+    "Stadtteil nicht in Wunschliste"
+   ]
+  },
+  "kleinanzeigen:3612492320": {
+   "first_seen": "2027-01-01T12:08:15+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
+   "match": false,
+   "title": "Wohnung in Herbsleben mit Garten",
+   "why": [
+    "Stadtteil nicht in Wunschliste"
+   ]
+  },
   "kowo:163B72D7-C419-7118-A695-41178B0D0E9A": {
    "first_seen": "2026-12-31T19:28:33+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Neues Jahr. Neues Zuhause. Neue Möglichkeiten!",
    "why": [
@@ -3657,7 +3700,7 @@
   },
   "kowo:4F652F92-B6FB-6BC4-1EE1-488A51543F25": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Helle 2- Raum Wohnung mit guter Anbindung im Erfurter Norden",
    "why": [
@@ -3667,7 +3710,7 @@
   },
   "kowo:61CB6CE7-0499-025B-D0A5-AEDAFEC2D336": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Frisch sanierte 2-Raum-Wohnung mit Balkon im Rieth",
    "why": [
@@ -3688,7 +3731,7 @@
   },
   "kowo:7528FB5A-3AA7-342C-8412-14B9076F9EDE": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Wohnen mit Weitblick, Balkon und guter Anbindung im Rieth.",
    "why": [
@@ -3698,7 +3741,7 @@
   },
   "kowo:CB74CEB1-C413-E2C0-339E-52C4EB08CCC9": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2027-01-01T00:52:48+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Gemütliche 2-Raum-Wohnung im Rieth",
    "why": [
@@ -3719,7 +3762,7 @@
   },
   "wg-gesucht:12878540": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Gemütliches Loft nahe der Krämerbrücke",
    "why": [
@@ -3729,7 +3772,7 @@
   },
   "wg-gesucht:13038524": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Balkonapartment mit Garten Nähe Hauptbahnhof",
    "why": [
@@ -3765,7 +3808,7 @@
   },
   "wg-gesucht:14455389": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Gemütliche 3-Zimmer-Wohnung in Erfurt-Möbisburg",
    "why": [
@@ -3775,7 +3818,7 @@
   },
   "wg-gesucht:14469869": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "2-Zimmer-Altbauwohnung für WGs, Pärchen und Kleinfamilien",
    "why": [
@@ -3785,7 +3828,7 @@
   },
   "wg-gesucht:14504845": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Schöne 2 Zimmer Wohnung in Uni Nähe, Nachmieter gesucht(Tel:01752590730)",
    "why": [
@@ -3794,7 +3837,7 @@
   },
   "wg-gesucht:14512700": {
    "first_seen": "2026-12-21T01:32:30+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "3 Zimmer in bester Altstadtlage mit Gäste-WC. Für WG oder Pärchen",
    "why": [
@@ -3814,7 +3857,7 @@
   },
   "wg-gesucht:14544043": {
    "first_seen": "2026-12-30T11:31:41+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "Möblierte 2-Zimmer-Wohnung auf Zeit in Erfurt | Januar-Angebot 850 €",
    "why": [
@@ -3825,7 +3868,7 @@
   },
   "wg-gesucht:9597303": {
    "first_seen": "2026-12-19T20:38:13+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "WG-fähige 3- Raum Wohnung in der Krämpfervorstadt",
    "why": [
@@ -3834,7 +3877,7 @@
   },
   "wg-gesucht:9744348": {
    "first_seen": "2026-12-31T11:54:55+00:00",
-   "last_seen": "2026-12-31T19:28:33+00:00",
+   "last_seen": "2027-01-01T12:08:15+00:00",
    "match": false,
    "title": "WLAN - möblierte 2,5 ZKB mit Balkon Reichartstraße 25",
    "why": [
